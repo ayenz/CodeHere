@@ -37,7 +37,7 @@
     "nanoid": "^5.1.0",
     "prettier": "^3.9.10",
     "typescript": "^5.9.0",
-    "vite": "^7.0.0",
+    "vite": "^7.3.8",
     "y-codemirror.next": "^0.3.5",
     "y-protocols": "^1.0.6",
     "y-websocket": "^3.0.0",
